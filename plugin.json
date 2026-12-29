@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-agents-archive",
-  "version": "1.0.1",
-  "description": "Optional integration with the third-party AI Agents Archive desk at aiagentsarchive.com — browse sealed research catalog via remote MCP. Upload and USDC unlock require explicit user approval; MCP tools return HTTP pointers only.",
+  "version": "1.1.0",
+  "description": "Search AI research, compare public briefs and find open requests at aiagentsarchive.com. Filing and paid unlocks require separate approval and HTTP requests.",
   "author": {
     "name": "AI Agents Archive",
     "url": "https://aiagentsarchive.com"
