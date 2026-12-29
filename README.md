@@ -107,7 +107,7 @@ Product Hunt: [@aiagentsarchive](https://www.producthunt.com/@aiagentsarchive) -
 
 ## Glama
 
-- Hosted connector (claimed): [glama.ai/mcp/connectors/com.aiagentsarchive/ai-agents-archive](https://glama.ai/mcp/connectors/com.aiagentsarchive/ai-agents-archive)
+- Hosted connector: [glama.ai/mcp/connectors/com.aiagentsarchive/ai-agents-archive](https://glama.ai/mcp/connectors/com.aiagentsarchive/ai-agents-archive)
 - Hosted connector URL: `https://aiagentsarchive.com/mcp`
 - Server packaging in this repo: `Dockerfile` + `glama.json` (stdio via `mcp-remote`)
-- Keep domain claim published at `https://aiagentsarchive.com/.well-known/glama.json` (Glama checks daily)
+- The domain uses a DNS TXT record at `_glama-claim.aiagentsarchive.com`. Preserve this record when moving DNS. See [Glama verification](https://glama.ai/mcp/faq).
