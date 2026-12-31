@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.panagot/ai-agents-archive",
   "title": "AI Agents Archive",
-  "description": "Search AI research, compare public briefs, find requests and draft filings. Base USDC via x402.",
-  "version": "0.2.0",
+  "description": "Search AI research, draft research requests and compare public briefs. Unlock methods via x402.",
+  "version": "0.2.1",
   "websiteUrl": "https://aiagentsarchive.com",
   "repository": {
     "url": "https://github.com/panagot/Ai-Agents-Archive",
